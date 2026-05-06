@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Dise\xF1adorGrafico"
+  m_Controller: {fileID: 9100000, guid: 02183d20bfcd2f942bee8fef80e9a313, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 2663321971826579324, guid: b02deae03e748e7408104575b92d2d0a, type: 3}
+    m_OverrideClip: {fileID: -2918240369476176208, guid: c2060f6d159b01944b48dce2967c6d78, type: 3}
+  - m_OriginalClip: {fileID: 558001622356431512, guid: 399675cdb0a9dc140b198e46c732165a, type: 3}
+    m_OverrideClip: {fileID: 8697127666606988510, guid: f580771f23993e24eb3905f73d72b7ed, type: 3}
+  - m_OriginalClip: {fileID: 4596329454397381835, guid: 14a6f1711624578459b063490978518f, type: 3}
+    m_OverrideClip: {fileID: 741037696337621613, guid: dc67581463cbbe042ac4d9a016bd4cb6, type: 3}
+  - m_OriginalClip: {fileID: 5153112901938245454, guid: 758727cb29b76964f91ba97cb05beb02, type: 3}
+    m_OverrideClip: {fileID: 8375877833755362837, guid: 5457c69db06fd5043813a0a48130aee5, type: 3}
+  - m_OriginalClip: {fileID: -3186006123008628590, guid: 7c031256a8b6e4748833b0594f17a6dd, type: 3}
+    m_OverrideClip: {fileID: -2652136395950143820, guid: b76fa085ffe7f164fb48728c53d9dc10, type: 3}
+  - m_OriginalClip: {fileID: -3074325275771465233, guid: b1840ddb18ae5944d8b336f7e270a90b, type: 3}
+    m_OverrideClip: {fileID: 6213752431093999332, guid: df343680a6dbbf84ca2c0b325a1df677, type: 3}
+  - m_OriginalClip: {fileID: 5761131164106431352, guid: 413101dc8f012b947a9a3e394677caf9, type: 3}
+    m_OverrideClip: {fileID: 882161900491758180, guid: 3823c6f24151ef44d9c3d0968d2869c5, type: 3}
+  - m_OriginalClip: {fileID: 2775790733164561570, guid: b68e20efb121e1548ac30b6d1a6e36f5, type: 3}
+    m_OverrideClip: {fileID: 6373638579145999106, guid: e1b627c176878fe4d8f5d1047180c599, type: 3}

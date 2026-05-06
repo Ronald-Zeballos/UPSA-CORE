@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Psicologo
+  m_Controller: {fileID: 9100000, guid: 02183d20bfcd2f942bee8fef80e9a313, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 2663321971826579324, guid: b02deae03e748e7408104575b92d2d0a, type: 3}
+    m_OverrideClip: {fileID: -665695720879361764, guid: 1d5d06c1e6a2a284dafdc110f81b6d92, type: 3}
+  - m_OriginalClip: {fileID: 558001622356431512, guid: 399675cdb0a9dc140b198e46c732165a, type: 3}
+    m_OverrideClip: {fileID: 85482255150039215, guid: fa8c27d1b64689f4ebe5d5b47ab6bfec, type: 3}
+  - m_OriginalClip: {fileID: 4596329454397381835, guid: 14a6f1711624578459b063490978518f, type: 3}
+    m_OverrideClip: {fileID: 2902045931803448928, guid: 5b837270f72843848acb4985d5ca8347, type: 3}
+  - m_OriginalClip: {fileID: 5153112901938245454, guid: 758727cb29b76964f91ba97cb05beb02, type: 3}
+    m_OverrideClip: {fileID: 6838717408506329829, guid: d1f6e6ac7ed3b4b4196df11f94c20344, type: 3}
+  - m_OriginalClip: {fileID: -3186006123008628590, guid: 7c031256a8b6e4748833b0594f17a6dd, type: 3}
+    m_OverrideClip: {fileID: -4470038757338965712, guid: 6f184661f80114e4ca74b718ebc9c6f7, type: 3}
+  - m_OriginalClip: {fileID: -3074325275771465233, guid: b1840ddb18ae5944d8b336f7e270a90b, type: 3}
+    m_OverrideClip: {fileID: -4500437182834882028, guid: 1b7a55e322bb8b74aac81bca2d16047d, type: 3}
+  - m_OriginalClip: {fileID: 5761131164106431352, guid: 413101dc8f012b947a9a3e394677caf9, type: 3}
+    m_OverrideClip: {fileID: 5384855044031118669, guid: 787aaf13e059d5e438e8e59febe667ce, type: 3}
+  - m_OriginalClip: {fileID: 2775790733164561570, guid: b68e20efb121e1548ac30b6d1a6e36f5, type: 3}
+    m_OverrideClip: {fileID: -8796867579253175102, guid: 043cdb15cf0fc2e49bc77a2debcad4a0, type: 3}

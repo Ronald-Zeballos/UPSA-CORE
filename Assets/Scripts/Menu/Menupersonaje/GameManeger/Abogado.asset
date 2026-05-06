@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 773b0a1e76e167448a8c0d9f0442c47f, type: 3}
+  m_Name: Abogado
+  m_EditorClassIdentifier: 
+  PersonaJugable: {fileID: 5810494775062673477, guid: 409a6f6a296fcb54abc7393f96954470, type: 3}
+  imagen: {fileID: -7372714962963451272, guid: 7f57a59ad4ea354449531a2f4369f8f2, type: 3}

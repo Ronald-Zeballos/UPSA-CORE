@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 773b0a1e76e167448a8c0d9f0442c47f, type: 3}
+  m_Name: Arquitecto
+  m_EditorClassIdentifier: 
+  PersonaJugable: {fileID: 1781163808560709111, guid: 3ca87a5cc09c6254b8d37fe7f5fc466f, type: 3}
+  imagen: {fileID: 7313851456528504658, guid: b0635371a7d8201458292df4a00cd6f1, type: 3}
